@@ -39,7 +39,7 @@
             !!!!!!!!!!!!!!!!!!!!  W A R N I N G  !!!!!!!!!!!!!!!!!!!!
                            This file is auto-generated
                 see https://github.com/grodansparadis/vscp-classes
-                        Generated: 2025-02-20 18:01:06.998792
+                        Generated: 2026-11-30 11:19:07.910287
 */
 
 'use strict';
@@ -99,9 +99,9 @@ module.exports.VSCP_TYPE_PROTOCOL_GET_EVENT_INTEREST = 40,
 module.exports.VSCP_TYPE_PROTOCOL_GET_EVENT_INTEREST_RESPONSE = 41,
 module.exports.VSCP_TYPE_PROTOCOL_ACTIVATE_NEW_IMAGE_ACK = 48,
 module.exports.VSCP_TYPE_PROTOCOL_ACTIVATE_NEW_IMAGE_NACK = 49,
-module.exports.VSCP_TYPE_PROTOCOL_START_BLOCK_ACK  = 50,
+module.exports.VSCP_TYPE_PROTOCOL_START_BLOCK_ACK = 50,
 module.exports.VSCP_TYPE_PROTOCOL_START_BLOCK_NACK = 51,
-module.exports.VSCP_TYPE_PROTOCOL_BLOCK_CHUNK_ACK  = 52,
+module.exports.VSCP_TYPE_PROTOCOL_BLOCK_CHUNK_ACK = 52,
 module.exports.VSCP_TYPE_PROTOCOL_BLOCK_CHUNK_NACK = 53,
 module.exports.VSCP_TYPE_PROTOCOL_BOOT_LOADER_CHECK = 54,
 module.exports.VSCP_TYPE_PROTOCOL_BOOT_LOADER_ABORT = 55,
@@ -153,9 +153,9 @@ vscp_type_map.set( (0 << 16) + 40,'VSCP_TYPE_PROTOCOL_GET_EVENT_INTEREST');
 vscp_type_map.set( (0 << 16) + 41,'VSCP_TYPE_PROTOCOL_GET_EVENT_INTEREST_RESPONSE'); 
 vscp_type_map.set( (0 << 16) + 48,'VSCP_TYPE_PROTOCOL_ACTIVATE_NEW_IMAGE_ACK'); 
 vscp_type_map.set( (0 << 16) + 49,'VSCP_TYPE_PROTOCOL_ACTIVATE_NEW_IMAGE_NACK'); 
-vscp_type_map.set( (0 << 16) + 50,'VSCP_TYPE_PROTOCOL_START_BLOCK_ACK '); 
+vscp_type_map.set( (0 << 16) + 50,'VSCP_TYPE_PROTOCOL_START_BLOCK_ACK'); 
 vscp_type_map.set( (0 << 16) + 51,'VSCP_TYPE_PROTOCOL_START_BLOCK_NACK'); 
-vscp_type_map.set( (0 << 16) + 52,'VSCP_TYPE_PROTOCOL_BLOCK_CHUNK_ACK '); 
+vscp_type_map.set( (0 << 16) + 52,'VSCP_TYPE_PROTOCOL_BLOCK_CHUNK_ACK'); 
 vscp_type_map.set( (0 << 16) + 53,'VSCP_TYPE_PROTOCOL_BLOCK_CHUNK_NACK'); 
 vscp_type_map.set( (0 << 16) + 54,'VSCP_TYPE_PROTOCOL_BOOT_LOADER_CHECK'); 
 vscp_type_map.set( (0 << 16) + 55,'VSCP_TYPE_PROTOCOL_BOOT_LOADER_ABORT'); 
@@ -302,7 +302,8 @@ module.exports.VSCP_TYPE_MEASUREMENT_INDUCTANCE = 23,
 module.exports.VSCP_TYPE_MEASUREMENT_FLUX_OF_LIGHT = 24,
 module.exports.VSCP_TYPE_MEASUREMENT_ILLUMINANCE = 25,
 module.exports.VSCP_TYPE_MEASUREMENT_RADIATION_DOSE_ABSORBED = 26,
-module.exports.VSCP_TYPE_MEASUREMENT_CATALYTIC_ACITIVITY = 27,
+module.exports.VSCP_TYPE_MEASUREMENT_CATALYTIC_ACTIVITY = 27,
+/* Alternative token, use VSCP_TYPE_MEASUREMENT_CATALYTIC_ACTIVITY */ module.exports.VSCP_TYPE_MEASUREMENT_CATALYTIC_ACITIVITY = 27,
 module.exports.VSCP_TYPE_MEASUREMENT_VOLUME = 28,
 module.exports.VSCP_TYPE_MEASUREMENT_SOUND_INTENSITY = 29,
 module.exports.VSCP_TYPE_MEASUREMENT_ANGLE = 30,
@@ -336,7 +337,8 @@ module.exports.VSCP_TYPE_MEASUREMENT_SPECTRAL_IRRADIANCE = 57,
 module.exports.VSCP_TYPE_MEASUREMENT_SOUND_PRESSURE = 58,
 module.exports.VSCP_TYPE_MEASUREMENT_SOUND_DENSITY = 59,
 module.exports.VSCP_TYPE_MEASUREMENT_SOUND_LEVEL = 60,
-module.exports.VSCP_TYPE_MEASUREMENT_DOSE_EQVIVALENT = 61,
+module.exports.VSCP_TYPE_MEASUREMENT_DOSE_EQUIVALENT = 61,
+/* Alternative token, use VSCP_TYPE_MEASUREMENT_DOSE_EQUIVALENT */ module.exports.VSCP_TYPE_MEASUREMENT_DOSE_EQVIVALENT = 61,
 module.exports.VSCP_TYPE_MEASUREMENT_RADIATION_DOSE_EXPOSURE = 62,
 module.exports.VSCP_TYPE_MEASUREMENT_POWER_FACTOR = 63,
 module.exports.VSCP_TYPE_MEASUREMENT_REACTIVE_POWER = 64,
@@ -370,7 +372,7 @@ vscp_type_map.set( (10 << 16) + 23,'VSCP_TYPE_MEASUREMENT_INDUCTANCE');
 vscp_type_map.set( (10 << 16) + 24,'VSCP_TYPE_MEASUREMENT_FLUX_OF_LIGHT'); 
 vscp_type_map.set( (10 << 16) + 25,'VSCP_TYPE_MEASUREMENT_ILLUMINANCE'); 
 vscp_type_map.set( (10 << 16) + 26,'VSCP_TYPE_MEASUREMENT_RADIATION_DOSE_ABSORBED'); 
-vscp_type_map.set( (10 << 16) + 27,'VSCP_TYPE_MEASUREMENT_CATALYTIC_ACITIVITY'); 
+vscp_type_map.set( (10 << 16) + 27,'VSCP_TYPE_MEASUREMENT_CATALYTIC_ACTIVITY'); 
 vscp_type_map.set( (10 << 16) + 28,'VSCP_TYPE_MEASUREMENT_VOLUME'); 
 vscp_type_map.set( (10 << 16) + 29,'VSCP_TYPE_MEASUREMENT_SOUND_INTENSITY'); 
 vscp_type_map.set( (10 << 16) + 30,'VSCP_TYPE_MEASUREMENT_ANGLE'); 
@@ -404,7 +406,7 @@ vscp_type_map.set( (10 << 16) + 57,'VSCP_TYPE_MEASUREMENT_SPECTRAL_IRRADIANCE');
 vscp_type_map.set( (10 << 16) + 58,'VSCP_TYPE_MEASUREMENT_SOUND_PRESSURE'); 
 vscp_type_map.set( (10 << 16) + 59,'VSCP_TYPE_MEASUREMENT_SOUND_DENSITY'); 
 vscp_type_map.set( (10 << 16) + 60,'VSCP_TYPE_MEASUREMENT_SOUND_LEVEL'); 
-vscp_type_map.set( (10 << 16) + 61,'VSCP_TYPE_MEASUREMENT_DOSE_EQVIVALENT'); 
+vscp_type_map.set( (10 << 16) + 61,'VSCP_TYPE_MEASUREMENT_DOSE_EQUIVALENT'); 
 vscp_type_map.set( (10 << 16) + 62,'VSCP_TYPE_MEASUREMENT_RADIATION_DOSE_EXPOSURE'); 
 vscp_type_map.set( (10 << 16) + 63,'VSCP_TYPE_MEASUREMENT_POWER_FACTOR'); 
 vscp_type_map.set( (10 << 16) + 64,'VSCP_TYPE_MEASUREMENT_REACTIVE_POWER'); 
@@ -441,7 +443,20 @@ module.exports.VSCP_TYPE_DATA_AD = 2,
 module.exports.VSCP_TYPE_DATA_DA = 3,
 module.exports.VSCP_TYPE_DATA_RELATIVE_STRENGTH = 4,
 module.exports.VSCP_TYPE_DATA_SIGNAL_LEVEL = 5,
-module.exports.VSCP_TYPE_DATA_SIGNAL_QUALITY = 6;
+module.exports.VSCP_TYPE_DATA_SIGNAL_QUALITY = 6,
+module.exports.VSCP_TYPE_DATA_GENERAL_COUNTER = 7,
+module.exports.VSCP_TYPE_DATA_PARTS_PER_X = 8,
+module.exports.VSCP_TYPE_DATA_STATE = 9,
+module.exports.VSCP_TYPE_DATA_PID_P = 11,
+module.exports.VSCP_TYPE_DATA_PID_I = 12,
+module.exports.VSCP_TYPE_DATA_PID_D = 13,
+module.exports.VSCP_TYPE_DATA_RESERVED14 = 14,
+module.exports.VSCP_TYPE_DATA_PID_KP = 15,
+module.exports.VSCP_TYPE_DATA_PID_KI = 16,
+module.exports.VSCP_TYPE_DATA_PID_KD = 17,
+module.exports.VSCP_TYPE_DATA_PID_SETPOINT = 18,
+module.exports.VSCP_TYPE_DATA_PID_PROCESS_VALUE = 19,
+module.exports.VSCP_TYPE_DATA_PID_ERROR = 20;
 
 
 vscp_type_map.set( (15 << 16) + 0,'VSCP_TYPE_DATA_GENERAL'); 
@@ -451,6 +466,19 @@ vscp_type_map.set( (15 << 16) + 3,'VSCP_TYPE_DATA_DA');
 vscp_type_map.set( (15 << 16) + 4,'VSCP_TYPE_DATA_RELATIVE_STRENGTH'); 
 vscp_type_map.set( (15 << 16) + 5,'VSCP_TYPE_DATA_SIGNAL_LEVEL'); 
 vscp_type_map.set( (15 << 16) + 6,'VSCP_TYPE_DATA_SIGNAL_QUALITY'); 
+vscp_type_map.set( (15 << 16) + 7,'VSCP_TYPE_DATA_GENERAL_COUNTER'); 
+vscp_type_map.set( (15 << 16) + 8,'VSCP_TYPE_DATA_PARTS_PER_X'); 
+vscp_type_map.set( (15 << 16) + 9,'VSCP_TYPE_DATA_STATE'); 
+vscp_type_map.set( (15 << 16) + 11,'VSCP_TYPE_DATA_PID_P'); 
+vscp_type_map.set( (15 << 16) + 12,'VSCP_TYPE_DATA_PID_I'); 
+vscp_type_map.set( (15 << 16) + 13,'VSCP_TYPE_DATA_PID_D'); 
+vscp_type_map.set( (15 << 16) + 14,'VSCP_TYPE_DATA_RESERVED14'); 
+vscp_type_map.set( (15 << 16) + 15,'VSCP_TYPE_DATA_PID_KP'); 
+vscp_type_map.set( (15 << 16) + 16,'VSCP_TYPE_DATA_PID_KI'); 
+vscp_type_map.set( (15 << 16) + 17,'VSCP_TYPE_DATA_PID_KD'); 
+vscp_type_map.set( (15 << 16) + 18,'VSCP_TYPE_DATA_PID_SETPOINT'); 
+vscp_type_map.set( (15 << 16) + 19,'VSCP_TYPE_DATA_PID_PROCESS_VALUE'); 
+vscp_type_map.set( (15 << 16) + 20,'VSCP_TYPE_DATA_PID_ERROR'); 
  
 //  CLASS1.INFORMATION = 20  -  Information
 module.exports.VSCP_TYPE_INFORMATION_GENERAL = 0,
@@ -980,7 +1008,8 @@ module.exports.VSCP_TYPE_WEATHER_WARNING_LEVEL2 = 47,
 module.exports.VSCP_TYPE_WEATHER_WARNING_LEVEL3 = 48,
 module.exports.VSCP_TYPE_WEATHER_WARNING_LEVEL4 = 49,
 module.exports.VSCP_TYPE_WEATHER_WARNING_LEVEL5 = 50,
-module.exports.VSCP_TYPE_WEATHER_ARMAGEDON = 51,
+module.exports.VSCP_TYPE_WEATHER_ARMAGEDDON = 51,
+/* Alternative token, use VSCP_TYPE_WEATHER_ARMAGEDDON */ module.exports.VSCP_TYPE_WEATHER_ARMAGEDON = 51,
 module.exports.VSCP_TYPE_WEATHER_UV_INDEX = 52;
 
 
@@ -1035,7 +1064,7 @@ vscp_type_map.set( (90 << 16) + 47,'VSCP_TYPE_WEATHER_WARNING_LEVEL2');
 vscp_type_map.set( (90 << 16) + 48,'VSCP_TYPE_WEATHER_WARNING_LEVEL3'); 
 vscp_type_map.set( (90 << 16) + 49,'VSCP_TYPE_WEATHER_WARNING_LEVEL4'); 
 vscp_type_map.set( (90 << 16) + 50,'VSCP_TYPE_WEATHER_WARNING_LEVEL5'); 
-vscp_type_map.set( (90 << 16) + 51,'VSCP_TYPE_WEATHER_ARMAGEDON'); 
+vscp_type_map.set( (90 << 16) + 51,'VSCP_TYPE_WEATHER_ARMAGEDDON'); 
 vscp_type_map.set( (90 << 16) + 52,'VSCP_TYPE_WEATHER_UV_INDEX'); 
  
 //  CLASS1.WEATHER_FORECAST = 95  -  Weather forecast
@@ -1115,7 +1144,8 @@ module.exports.VSCP_TYPE_CONFIGURATION_COMMIT = 7,
 module.exports.VSCP_TYPE_CONFIGURATION_COMMIT_ACK = 8,
 module.exports.VSCP_TYPE_CONFIGURATION_COMMIT_NACK = 9,
 module.exports.VSCP_TYPE_CONFIGURATION_RELOAD = 10,
-module.exports.VSCP_TYPE_CONFIGURATION_REALOD_ACK = 11,
+module.exports.VSCP_TYPE_CONFIGURATION_RELOAD_ACK = 11,
+/* Alternative token, use VSCP_TYPE_CONFIGURATION_RELOAD_ACK */ module.exports.VSCP_TYPE_CONFIGURATION_REALOD_ACK = 11,
 module.exports.VSCP_TYPE_CONFIGURATION_RELOAD_NACK = 12,
 module.exports.VSCP_TYPE_CONFIGURATION_RESTORE = 13,
 module.exports.VSCP_TYPE_CONFIGURATION_RESTORE_ACK = 14,
@@ -1137,7 +1167,7 @@ vscp_type_map.set( (120 << 16) + 7,'VSCP_TYPE_CONFIGURATION_COMMIT');
 vscp_type_map.set( (120 << 16) + 8,'VSCP_TYPE_CONFIGURATION_COMMIT_ACK'); 
 vscp_type_map.set( (120 << 16) + 9,'VSCP_TYPE_CONFIGURATION_COMMIT_NACK'); 
 vscp_type_map.set( (120 << 16) + 10,'VSCP_TYPE_CONFIGURATION_RELOAD'); 
-vscp_type_map.set( (120 << 16) + 11,'VSCP_TYPE_CONFIGURATION_REALOD_ACK'); 
+vscp_type_map.set( (120 << 16) + 11,'VSCP_TYPE_CONFIGURATION_RELOAD_ACK'); 
 vscp_type_map.set( (120 << 16) + 12,'VSCP_TYPE_CONFIGURATION_RELOAD_NACK'); 
 vscp_type_map.set( (120 << 16) + 13,'VSCP_TYPE_CONFIGURATION_RESTORE'); 
 vscp_type_map.set( (120 << 16) + 14,'VSCP_TYPE_CONFIGURATION_RESTORE_ACK'); 
@@ -1663,6 +1693,9 @@ vscp_type_map.set( (1034 << 16) + 1,'VSCP2_TYPE_SECURITY_SETKEY');
  
 //  CLASS2.MEASUREMENT_FLOAT = 1060  -  Level II Measurement float
 // Event types is the same as  CLASS1.MEASUREMENT = 10  -  Measurement
+ 
+//  CLASS2.TIMED_WEATHER_FORECAST = 1080  -  Timed weather forecast
+// Event types is the same as  CLASS1.WEATHER = 90  -  Weather
  
 //  CLASS2.VSCPD = 65535  -  Level II VSCP Daemon internal events
 module.exports.VSCP2_TYPE_VSCPD_GENERAL = 0,
