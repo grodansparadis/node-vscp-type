@@ -1,6 +1,6 @@
 # node-vscp-type
 
-<img src="https://vscp.org/images/logo.png" width="100">
+<img src="./logo.png" width="100">
 
 VSCP type constants for the node.js package **node-vscp-type**
 
