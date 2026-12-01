@@ -39,7 +39,7 @@
             !!!!!!!!!!!!!!!!!!!!  W A R N I N G  !!!!!!!!!!!!!!!!!!!!
                            This file is auto-generated
                 see https://github.com/grodansparadis/vscp-classes
-                        Generated: 2026-11-30 11:19:07.910287
+                        Generated: 2026-12-01 17:23:18.633283
 */
 
 'use strict';

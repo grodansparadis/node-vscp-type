@@ -9,6 +9,17 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 - No changes since the last release.
 
+## v1.0.23 - 2026-12-01
+
+- Regenerated type constants from vscp-classes 7ad8001
+- Added CLASS1.DATA types 7-20 (GENERAL_COUNTER, PARTS_PER_X, STATE, PID_*)
+- Fixed misspelled tokens: CATALYTIC_ACTIVITY, DOSE_EQUIVALENT, WEATHER_ARMAGEDDON,
+  CONFIGURATION_RELOAD_ACK (old spellings kept as aliases)
+- Removed trailing space from START_BLOCK_ACK / BLOCK_CHUNK_ACK names in the type map
+- eslint devDependency >=9.39.1 (332d6b3)
+- Dependabot updates: brace-expansion, js-yaml, @humanfs/node, flatted, minimatch
+- Added README_CHANGES.md (5300c26)
+
 ## v1.0.22 - 2025-02-23
 
 - Updated dependencies (8d93d3f)
