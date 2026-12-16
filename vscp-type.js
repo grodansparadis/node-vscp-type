@@ -1,8 +1,8 @@
 // VSCP type definition file
 //
-// Copyright © 2012-2021 Ake Hedman, The VSCP Project
+// Copyright © 2012-2026 Ake Hedman, The VSCP Project
 // <info@vscp.org>
-// Copyright © 2015-2021 Andreas Merkle
+// Copyright © 2015-2026 Andreas Merkle
 // <vscp@blue-andi.de>
 //
 // Licence:
@@ -11,7 +11,7 @@
 //
 // The MIT License (MIT)
 //
-// Copyright © 2012-2021 The VSCP Project
+// Copyright © 2012-2026 The VSCP Project
 //
 // Permission is hereby granted, free of charge, to any person obtaining a copy
 // of this software and associated documentation files (the "Software"), to deal
@@ -39,7 +39,7 @@
             !!!!!!!!!!!!!!!!!!!!  W A R N I N G  !!!!!!!!!!!!!!!!!!!!
                            This file is auto-generated
                 see https://github.com/grodansparadis/vscp-classes
-                        Generated: 2026-12-01 17:23:18.633283
+                        Generated: 2026-12-16 14:25:02.589306
 */
 
 'use strict';
@@ -569,7 +569,13 @@ module.exports.VSCP_TYPE_INFORMATION_ENTER = 84,
 module.exports.VSCP_TYPE_INFORMATION_EXIT = 85,
 module.exports.VSCP_TYPE_INFORMATION_INCREMENTED = 86,
 module.exports.VSCP_TYPE_INFORMATION_DECREMENTED = 87,
-module.exports.VSCP_TYPE_INFORMATION_PROXIMITY_DETECTED = 88;
+module.exports.VSCP_TYPE_INFORMATION_PROXIMITY_DETECTED = 88,
+module.exports.VSCP_TYPE_INFORMATION_MOONRISE = 89,
+module.exports.VSCP_TYPE_INFORMATION_MOONSET = 90,
+module.exports.VSCP_TYPE_INFORMATION_NEW_MOON = 91,
+module.exports.VSCP_TYPE_INFORMATION_FIRST_QUARTER_MOON = 92,
+module.exports.VSCP_TYPE_INFORMATION_FULL_MOON = 93,
+module.exports.VSCP_TYPE_INFORMATION_LAST_QUARTER_MOON = 94;
 
 
 vscp_type_map.set( (20 << 16) + 0,'VSCP_TYPE_INFORMATION_GENERAL'); 
@@ -661,6 +667,12 @@ vscp_type_map.set( (20 << 16) + 85,'VSCP_TYPE_INFORMATION_EXIT');
 vscp_type_map.set( (20 << 16) + 86,'VSCP_TYPE_INFORMATION_INCREMENTED'); 
 vscp_type_map.set( (20 << 16) + 87,'VSCP_TYPE_INFORMATION_DECREMENTED'); 
 vscp_type_map.set( (20 << 16) + 88,'VSCP_TYPE_INFORMATION_PROXIMITY_DETECTED'); 
+vscp_type_map.set( (20 << 16) + 89,'VSCP_TYPE_INFORMATION_MOONRISE'); 
+vscp_type_map.set( (20 << 16) + 90,'VSCP_TYPE_INFORMATION_MOONSET'); 
+vscp_type_map.set( (20 << 16) + 91,'VSCP_TYPE_INFORMATION_NEW_MOON'); 
+vscp_type_map.set( (20 << 16) + 92,'VSCP_TYPE_INFORMATION_FIRST_QUARTER_MOON'); 
+vscp_type_map.set( (20 << 16) + 93,'VSCP_TYPE_INFORMATION_FULL_MOON'); 
+vscp_type_map.set( (20 << 16) + 94,'VSCP_TYPE_INFORMATION_LAST_QUARTER_MOON'); 
  
 //  CLASS1.CONTROL = 30  -  Control
 module.exports.VSCP_TYPE_CONTROL_GENERAL = 0,
