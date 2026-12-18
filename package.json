@@ -1,6 +1,6 @@
 {
   "name": "node-vscp-type",
-  "version": "1.0.23",
+  "version": "1.0.24",
   "description": "VSCP type constants",
   "main": "vscp-type.js",
   "scripts": {
