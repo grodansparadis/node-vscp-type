@@ -7,7 +7,7 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
-- No changes since the last release.
+- Leave the local .codacy/ folder out of the npm package (.npmignore; npm does not use .gitignore when .npmignore exists)
 
 ## v1.0.24 - 2026-12-18
 
