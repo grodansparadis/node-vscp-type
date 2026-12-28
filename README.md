@@ -2,6 +2,8 @@
 
 <img src="./logo.png" width="100">
 
+**Documentation:** <https://docs.vscp.org/>
+
 VSCP type constants for the node.js package **node-vscp-type**
 
 ## Install
