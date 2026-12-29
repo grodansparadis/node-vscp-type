@@ -7,6 +7,8 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
+## v1.0.25 - 2026-12-29
+
 - Docs: link to the documentation at the top of the README
 - Leave the local .codacy/ folder out of the npm package (.npmignore; npm does not use .gitignore when .npmignore exists)
 
